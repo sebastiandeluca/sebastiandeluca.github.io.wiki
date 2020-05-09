@@ -1,0 +1,1 @@
+ideally, everything on here was written by Sebastian Deluca-- so... rights reserved I guess? Is that even legal?
